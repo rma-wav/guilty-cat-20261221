@@ -1,0 +1,1 @@
+{"description":"One 1024x1024 PNG drawn entirely from code: a guilty orange cat with a coffee-wet paw and paw-print evidence beside a knocked-over mug, pretending to watch a bird.","license":"MIT","name":"guilty-cat-20261221","private":true,"scripts":{"start":"node --experimental-strip-types main.ts"},"type":"module","version":"1.0.0"}
